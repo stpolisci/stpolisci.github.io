@@ -4,15 +4,11 @@ project:
 
 website:
   site-url: "https://www.stpolisci.net/"
-  title: "Website"
+  title: "Sena Tanaka"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - href: about/about.qmd
-        text: About
-      - href: cv/cv.qmd
-        text: CV
       - href: research/research.qmd
         text: Research
       - href: notes/notes.qmd

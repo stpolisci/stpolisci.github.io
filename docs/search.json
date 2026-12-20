@@ -1,9 +1,30 @@
 [
   {
-    "objectID": "about/about.html",
-    "href": "about/about.html",
-    "title": "About",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
     "section": "",
-    "text": "About this site"
+    "text": "Welcome to my personal website. I am Sena Tanaka, a graduate student at the Osaka School of International Public Policy (OSIPP), the University of Osaka, Japan.\nMy research centers on the relationship between electoral institutions and democratic accountability. In particular, I examine how electoral rules structure the incentives and behavior of voters and politicians, and how the interplay between these actors shapes the nature of political representation and the functioning of democratic accountability.\nContact Information\nPlease feel free to contact me using the information provided below.\n\nEmail: sena.tanaka0210[at]gmail.com\nAddress: 1-31 Machikaneyama, Toyonaka, Osaka 560-0043, Japan"
+  },
+  {
+    "objectID": "notes/notes.html",
+    "href": "notes/notes.html",
+    "title": "Notes",
+    "section": "",
+    "text": "Under construction."
+  },
+  {
+    "objectID": "research/research.html",
+    "href": "research/research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Work in Progress\n\nParenthood and the Cost of Voting: Evidence from Japan’s Polling Station Access Reform\nElectoral Institutions and Strategic Blame Avoidance\nTechnical Intern Training Program and Support for Radical Right Parties\n\nMISC\n\nNatural Disaster and Political Corruption (Student paper series at Doshisha University)"
+  },
+  {
+    "objectID": "index.html#sena-tanaka",
+    "href": "index.html#sena-tanaka",
+    "title": "Home",
+    "section": "",
+    "text": "Welcome to my website! I am a graduate student at the Osaka School of International Public Policy (OSIPP), the University of Osaka, Japan.\nMy research interests center on electoral institutions and democratic accountability. Specifically, I examine how electoral rules shape the behavior of voters and politicians and how their interactions, in turn, affect political representation and accountability."
   }
 ]

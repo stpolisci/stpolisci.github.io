@@ -1,3 +1,14 @@
 ---
-title: "Website"
+title: "Home"
 ---
+
+Welcome to my personal website. I am **Sena Tanaka**, a graduate student at the Osaka School of International Public Policy (OSIPP), the University of Osaka, Japan.
+
+My research centers on the relationship between electoral institutions and democratic accountability. In particular, I examine how electoral rules structure the incentives and behavior of voters and politicians, and how the interplay between these actors shapes the nature of political representation and the functioning of democratic accountability.
+
+**Contact Information**
+
+Please feel free to contact me using the information provided below.
+
+- Email: sena.tanaka0210[at]gmail.com
+- Address: 1-31 Machikaneyama, Toyonaka, Osaka 560-0043, Japan
