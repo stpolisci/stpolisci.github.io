@@ -4,7 +4,7 @@ project:
 
 website:
   site-url: "https://www.stpolisci.net/"
-  title: "Sena Tanaka"
+  title: "**Sena Tanaka**"
   navbar:
     left:
       - href: index.qmd
@@ -22,6 +22,7 @@ format:
     theme:
       - cosmo
       - brand
+      - theme.scss
     css: styles.css
     toc: true
 

@@ -6,8 +6,8 @@ title: "Research"
 
 - Parenthood and the Cost of Voting: Evidence from Japan’s Polling Station Access Reform
 - Electoral Institutions and Strategic Blame Avoidance
-- Technical Intern Training Program and Support for Radical Right Parties
+<!-- - Technical Intern Training Program and Support for Radical Right Parties -->
 
-**MISC**
+<!-- **MISC**
 
-- Natural Disaster and Political Corruption (Student paper series at Doshisha University)
+- Natural Disaster and Political Corruption (Student paper series at Doshisha University) -->

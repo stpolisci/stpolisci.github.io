@@ -1,0 +1,14 @@
+/*-- scss:defaults --*/
+
+// Keep the default cosmo design; only swap the accent color to Hazy Lilac
+$hazy-lilac: #9b8e9c;
+
+$primary: $hazy-lilac;
+$link-color: $hazy-lilac;
+
+/*-- scss:rules --*/
+
+// Bold navbar section links
+.navbar .nav-link {
+  font-weight: 700;
+}
