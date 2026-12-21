@@ -9,6 +9,7 @@ credentials.json
 /_site/
 /.quarto/
 *_files/
+**/*.quarto_ipynb
 
 # OS files
 .DS_Store
@@ -21,5 +22,3 @@ Thumbs.db
 # Claude
 CLAUDE.md
 .claude/
-
-**/*.quarto_ipynb
