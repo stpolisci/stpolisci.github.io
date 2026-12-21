@@ -3,6 +3,7 @@ project:
   output-dir: docs
 
 website:
+  draft-mode: gone
   site-url: "https://www.stpolisci.net/"
   title: "**Sena Tanaka**"
   navbar:

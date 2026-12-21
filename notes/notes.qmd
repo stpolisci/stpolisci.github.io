@@ -1,5 +1,25 @@
 ---
 title: "Notes"
+toc: false
+listing:
+  contents: "posts/*/index.qmd"
+  type: default
+  sort: "date desc"
+  fields: [date, title, description, categories]
+  categories: true
+  filter-ui: true
+  page-size: 10
 ---
 
-Under construction.
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const listing = document.querySelector("#listing-listing");
+  if (listing && !listing.querySelector(".list > *")) {
+    listing.hidden = true;
+    document.querySelector("#quarto-margin-sidebar")?.setAttribute("hidden", "");
+    const message = document.createElement("p");
+    message.textContent = "No posts yet.";
+    listing.before(message);
+  }
+});
+</script>

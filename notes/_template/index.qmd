@@ -1,0 +1,9 @@
+---
+title: "Note title"
+date: 2026-12-21
+description: "A short summary for the Notes page."
+categories: [Methods]
+draft: true
+---
+
+Write the note here.
