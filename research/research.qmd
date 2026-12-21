@@ -2,12 +2,12 @@
 title: "Research"
 ---
 
-**Work in Progress**
+## Work in Progress
 
 - Parenthood and the Cost of Voting: Evidence from Japan’s Polling Station Access Reform
-- Electoral Institutions and Strategic Blame Avoidance
-<!-- - Technical Intern Training Program and Support for Radical Right Parties -->
+- Foreign Workers and Support for Radical Right Parties: Evidence from Technical Intern Traning Program in Japan
 
-<!-- **MISC**
 
-- Natural Disaster and Political Corruption (Student paper series at Doshisha University) -->
+**MISC**
+
+- Natural Disaster and Political Corruption (Student paper series at Doshisha University)
